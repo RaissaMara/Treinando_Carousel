@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Raíssa Mara Alves Gomes Santana">
+    <meta name="description" content="Criando Slider com HTML, CSS e JavaScript">
+
+    <title>TreinandoCarousel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="slider">
+        
+        <div class="slides">
+            <!-- radio de butões -->
+            <input type="radio" name="radio-btn" id="radio1">
+            <input type="radio" name="radio-btn" id="radio2">
+            <input type="radio" name="radio-btn" id="radio3">
+            <input type="radio" name="radio-btn" id="radio4">
+            <!-- fim radio butões -->
+            
+            <!-- imagens dos slides -->
+            <div class="slide Primeiro">
+                <img src="img/mulher.avif" alt="imagem_Mulher">
+            </div>
+            <div class="slide segundo">
+                <img src="img/foto_natureza_2.jpeg" alt="Imagem_Natureza">
+            </div>
+            <div class="slide terceiro">
+                <img src="img/nenem.jpg" alt="Imagem_Nenem">
+            </div>
+            <div class="slide quarto">
+                <img src="img/casaL.jpg" alt="Imagem_Casal">
+            </div>
+            <!-- fim das Imagens em Slides -->
+            
+            <!-- navegação -->
+            <div class="navegation-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+                <div class="auto-btn4"></div>
+            </div>
+            
+            <!-- manual navegação -->
+            <div class="manual-navegacao">
+                <label for="radio1" class="manual-btn"></label>
+                <label for="radio2" class="manual-btn"></label>
+                <label for="radio3" class="manual-btn"></label>
+                <label for="radio4" class="manual-btn"></label>
+            </div>
+                
+        </div>   
+        
+        <script src="main.js" defer></script>
+    </body>
+    </html>
